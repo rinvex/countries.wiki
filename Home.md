@@ -31,6 +31,9 @@ $japan = (new Country)->find('JP', ['name', 'demonym', 'currency']);
 ```
 
 ---
-### Mission accomplished! You're good to use this package right now! :white_check_mark:
-### Unless you need baby steps detailing the previous code, you can skip it! :wink:
+
+** Mission accomplished! You're good to use this package right now! :white_check_mark: **
+
+** Unless you're new to this kind of stuff, you can skip the following steps! :wink: **
+
 ---
