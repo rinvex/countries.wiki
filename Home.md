@@ -11,7 +11,7 @@
 [![SensioLabs Insight](https://img.shields.io/sensiolabs/i/f2dca242-eb65-4bcc-8481-cd27ea16c804.svg?label=SensioLabs&style=flat-square)](https://insight.sensiolabs.com/projects/f2dca242-eb65-4bcc-8481-cd27ea16c804)
 
 
-## Quick Example [TL;DR]
+## Quick Example (TL;DR)
 
 Install via `composer require rinvex/country`, then use as follows:
 ```php
