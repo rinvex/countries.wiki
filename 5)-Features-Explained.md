@@ -1,0 +1,77 @@
+- `name`
+    - `common` - common name in english
+    - `official` - official name in english
+    - `native` - list of all native names
+        - key: three-letter ISO 639-3 language alpha code
+        - value: name object
+            - key: `official` - official name translation
+            - key: `common` - common name translation
+- `demonym` - name of residents
+- `capital` - capital city
+- `iso_3166_1_alpha2` - code ISO 3166-1 alpha-2
+- `iso_3166_1_alpha3` -code ISO  3166-1 alpha-3
+- `iso_3166_1_numeric` - code ISO 3166-1 numeric
+- `currency` - ISO 4217 currency code(s)
+    - key: three-letter ISO 4217 currency code
+    - value: currency object
+        - key: `iso_4217_code` - three-letter ISO 4217 currency alpha code
+        - key: `iso_4217_numeric` - three-number ISO 4217 currency numeric code
+        - key: `iso_4217_name` - official ISO 4217 currency name
+        - key: `iso_4217_minor_unit` - minor currency unit
+- `tld` - country code top-level domain
+- `alt_spellings` - alternative spellings
+- `languages` - list of official languages
+    - key: three-letter ISO 639-3 language code
+    - value: name of the language in english
+- `translations` - list of name translations
+    - key: three-letter ISO 639-3 language code
+    - value: name object
+        - key: `official` - official name translation
+        - key: `common` - common name translation
+- `geo`
+    - `continent` - continents that country lies in
+        - key: two-letter continent code
+        - value: name of the continent in english
+    - `postal_code` - geographical area postal code
+    - `latitude` - short form of latitude coordinate point
+    - `latitude_dec` - described latitude coordinate point
+    - `longitude` - short form of longitude coordinate point
+    - `longitude_dec` - described longitude coordinate point
+    - `max_latitude` - maximum latitude coordinate point
+    - `max_longitude` - maximum longitude coordinate point
+    - `min_latitude` - minimum latitude coordinate point
+    - `min_longitude` - minimum longitude coordinate point
+    - `area` - land area in km²
+    - `region` - geographical region
+    - `subregion` - geographical sub-region
+    - `world_region` - geographical world region
+    - `region_code` - geographical region numeric code
+    - `subregion_code` - geographical sub-region numeric code 
+    - `landlocked` - landlocked status
+    - `borders` - land borders
+    - `independent` - independent status
+- `dialling`
+    - `calling_code` - calling code(s)
+    - `national_prefix` - national prefix
+    - `national_number_lengths` - national number lengths
+    - `national_destination_code_lengths` - national destination code lengths 
+    - `international_prefix` - international prefix
+- `extra`
+    - `geonameid` - Geoname ID
+    - `edgar` - Electronic Data Gathering, Analysis, and Retrieval system
+    - `itu` - Codes assigned by the International Telecommunications Union
+    - `marc` - MAchine-Readable Cataloging codes from the Library of Congress
+    - `wmo` - Country abbreviations by the World Meteorological Organization
+    - `ds` - Distinguishing signs of vehicles in international traffic
+    - `fifa` - Codes assigned by the Fédération Internationale de Football Association
+    - `fips` - Codes from the U.S. Federal Information Processing Standard
+    - `gaul` - Global Administrative Unit Layers from the Food and Agriculture Organization
+    - `ioc` - Codes assigned by the International Olympics Committee
+    - `cowc` - Correlates of War character
+    - `cown` - Correlates of War numeric
+    - `fao` - Food and Agriculture Organization 
+    - `imf` - International Monetary Fund 
+    - `ar5` - Fifth Assessment Report (AR5) 
+    - `address_format` - Address forma
+    - `eu_member` - European Union Member
+    - `vat_rates` - Value-Added Tax
