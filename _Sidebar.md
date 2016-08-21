@@ -1,1 +1,0 @@
-[Rinvex](https://rinvex.com)
